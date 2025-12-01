@@ -41,6 +41,14 @@ This repository is intentionally lightweight and non-operational.
 - Advisory boards and delivery stakeholders  
 - Technical collaborators (orientation only)
 
+Onboarding Hub
+      ↓
+HERO Academy
+      ↓
+HEX / STAX / Learning DNA
+(private systems)
+No proprietary source code, models, or datasets are exposed in this repository.
+
 ---
 
 ## Status
