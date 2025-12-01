@@ -4,10 +4,10 @@ This repository provides a **high-level onboarding and demonstration reference**
 for the Ascendium Group ecosystem.
 
 It is designed to support:
-- ✅ Evaluator and funder walkthroughs  
-- ✅ Partner understanding and orientation  
-- ✅ Non-technical stakeholder alignment  
-- ✅ Consortium onboarding (education, youth, sport, digital innovation)
+-  Evaluator and funder walkthroughs  
+-  Partner understanding and orientation  
+-  Non-technical stakeholder alignment  
+-  Consortium onboarding (education, youth, sport, digital innovation)
 
 ---
 
@@ -25,7 +25,7 @@ It reflects the **structure, flow, and pedagogical logic** behind initiatives su
 
 ## Important Note on Scope
 
-> ⚠️ This is a **demonstration and orientation hub only**.
+ This is a **demonstration and orientation hub only**.
 
 Core systems, AI logic, game engines, assessments, and data infrastructure
 are maintained in **private repositories and protected environments**.
@@ -53,6 +53,6 @@ No proprietary source code, models, or datasets are exposed in this repository.
 
 ## Status
 
-✅ Active  
-✅ Maintained as a reference-based onboarding hub  
-✅ Aligned with Ascendium Group project architecture
+ Active  
+ Maintained as a reference-based onboarding hub  
+ Aligned with Ascendium Group project architecture
